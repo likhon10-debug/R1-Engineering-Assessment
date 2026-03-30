@@ -1,0 +1,75 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+html { font-size: 14px; }
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-variant-numeric: tabular-nums;
+  background: #F7F9FC;
+  color: #111827;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+/* Smooth transitions on interactive elements */
+a, button { transition: all 0.15s ease; }
+
+/* Ant Design card hover lift */
+.ant-card-hoverable:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.10), 0 2px 8px rgba(0,0,0,0.06) !important;
+}
+
+/* Cleaner table header */
+.ant-table-thead > tr > th {
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.06em !important;
+  color: #6B7280 !important;
+}
+
+/* Active sidebar item left border */
+.ant-menu-dark .ant-menu-item-selected::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 6px; bottom: 6px;
+  width: 3px;
+  background: #60A5FA;
+  border-radius: 0 3px 3px 0;
+}
+.ant-menu-dark .ant-menu-item-selected {
+  position: relative;
+}
+
+/* Tag — no uppercase by default */
+.ant-tag { font-weight: 500; }
+
+/* Segmented control */
+.ant-segmented { font-weight: 500; }
+
+/* Page max width */
+.page-container { max-width: 1440px; }
+
+/* Code / ID mono text */
+.mono {
+  font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace;
+  font-size: 0.9em;
+}
+
+/* Visually hidden */
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px;
+  padding: 0; margin: -1px; overflow: hidden;
+  clip: rect(0,0,0,0); border: 0;
+}
